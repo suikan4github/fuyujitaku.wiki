@@ -38,11 +38,11 @@ After modifying the /etc/default/grub file, we need to update the grub configura
 This is done by using the update-grub command.
 
 ### Create /etc/systemd/sleep.conf.d/sleep.conf file
-By default, Ubuntu 24.04 and its flavors enable the hybrid sleep and Suspend-then-Hibernate by default. But the HibernateDelaySec parameter is not set by default.
+By default, Ubuntu 24.04 and its flavors enable the hybrid sleep and Suspend-then-Hibernate. But the HibernateDelaySec parameter is not set by default.
 
 To set the HibernateDelaySec parameter, we need to create the /etc/systemd/sleep.conf.d/sleep.conf file.
 
-Fuyujitaku will set the HibernateDelaySec parameter to 900 seconds (15 minutes) by default. User can override this value by editing the /etc/systemd/sleep.conf.d/sleep.conf file manually.
+Fuyujitaku will set the HibernateDelaySec to 900[Sec] by default. User can override this value by HIBERNATE_DELAY_SEC environment variable.
 
 ### Create /etc/polkit-1/rules.d/50-hibernate.rules file
 By default, hibernation needs root privilege. But we can allow the user to hibernate without a password by creating the /etc/polkit-1/rules.d/50-hibernate.rules file.
