@@ -6,7 +6,7 @@ The Linux system with LUKS encryption waits for the correct password without a t
 
 Some users may want to forbid this Lid Open Resume function. Unfortunately, some PC doesn't allow disabling this functionality from the UEFI firmware. Then, the user needs to forbid from using Linux. 
 
-To make it happen, we can trick the PC: "This is not hibernation. This is shut down. 
+To make it happen, we can trick the PC: "This is not hibernation. This is shut down."
 
 This is able to set the HibernateMode parameter in the /etc/systemd/sleepd.conf. In the PC configured by Fuyujitaku, the user can add `HibernateMode=shutdown platform` to the /etc/systemd/sleep.conf.d/hibernate.conf.
 
