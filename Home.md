@@ -4,3 +4,4 @@ Fuyujitaku ("冬じたく" in Japanese. Preparation for winter) is a script to p
 
 - [[How-it-works|How it works]].
 - [[How-it-reverts|How it reverts]].
+- [[How-to-forbid-to-resume-by-opening-the-lid]].
