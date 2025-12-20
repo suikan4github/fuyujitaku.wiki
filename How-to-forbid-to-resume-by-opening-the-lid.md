@@ -8,10 +8,10 @@ Some users may want to forbid this Lid Open Resume function. Unfortunately, some
 
 To make it happen, we can trick the PC: "This is not hibernation. This is shut down. 
 
-This is able to set the HibernateMode parameter in the /etc/systemd/sleepd.conf. In the PC configured by Fuyujitaku, the user can add `HibernateMode=shutdown` to the /etc/systemd/sleep.conf.d/hibernate.conf.
+This is able to set the HibernateMode parameter in the /etc/systemd/sleepd.conf. In the PC configured by Fuyujitaku, the user can add `HibernateMode=shutdown platform` to the /etc/systemd/sleep.conf.d/hibernate.conf.
 
 ```
 [Sleep]
 HibernateDelaySec=86400
-HibernateMode=shutdown
+HibernateMode=shutdown platform
 ```
